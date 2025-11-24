@@ -1,0 +1,45 @@
+[
+  {
+    "title": "簡介與願景",
+    "icon": "person",
+    "content": [
+      {
+        "heading": "軟體工程師之路",
+        "description": "對於前端非常有興趣,目前正在開發教學網站",
+        "imageUrl": ""
+      },
+      {
+        "heading": "職涯目標",
+        "description": "持續深耕前端技術，特別是狀態管理和 UI/UX 實踐，目標成為能夠領導小型專案的全端工程師。",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "title": "教育背景",
+    "icon": "school",
+    "content": [
+      {
+        "heading": "國立高雄科技大學",
+        "description": "資訊工程學系",
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "title": "興趣",
+    "icon": "Hobby",
+    "content": [
+      {
+        "heading": "靜態",
+        "description": "看電影、小說",
+        "imageUrl": ""
+      },
+      {
+        "heading": "動態",
+        "description": "游泳、健身",
+        "imageUrl": ""
+      }
+    ]
+  }
+]
